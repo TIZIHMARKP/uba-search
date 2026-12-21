@@ -1,0 +1,7 @@
+Model   Configuration                         P@10     MAP   nDCG@10
+tf-idf  no stop words, no stemming          0.1996  0.2477    0.3027
+BM25    no stop words, no stemming          0.2298  0.2819    0.3489
+tf-idf  stop words removed, no stemming     0.2044  0.2536    0.3096
+BM25    stop words removed, no stemming     0.2378  0.2958    0.3655
+tf-idf  stop words removed + stemming       0.2209  0.2761    0.3369
+BM25    stop words removed + stemming       0.2436  0.3195    0.3802
